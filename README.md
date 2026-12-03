@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://github.com/any-person-front">
+<a href="https://github.com/Abdugaffur">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Middle%2B+Frontend+Developer;Building+Modern+Web+Experiences;Clean+Code+%7C+Scalable+Architecture;Always+Learning+Something+New" />
 </a>
 
 <br/>
 
-<a href="https://github.com/any-person-front"><img src="https://img.shields.io/badge/GitHub-any--person--front-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a> <img src="https://komarev.com/ghpvc/?username=abdugaffur-front&style=for-the-badge&color=0055ff&label=PROFILE+VIEWS" />
+<a href="https://github.com/any-person-front"><img src="https://img.shields.io/badge/GitHub-any--person--front-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a> <img src="https://komarev.com/ghpvc/?username=Abdugaffur&style=for-the-badge&color=0055ff&label=PROFILE+VIEWS" />
 
 </div>
 
