@@ -1,14 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:090979,50:0055ff,100:00d4ff&text=ABDUGAFFUR&fontColor=ffffff&fontSize=65&fontAlignY=45&desc=Frontend%20Developer%20%7C%20Software%20Engineer&descAlignY=65&animation=fadeIn" width="100%" />
-
 <a href="https://github.com/any-person-front">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Middle%2B+Frontend+Developer;Building+Modern+Web+Experiences;Clean+Code+%7C+Scalable+Architecture;Always+Learning+Something+New" />
 </a>
 
 <br/>
 
-<a href="https://github.com/any-person-front"><img src="https://img.shields.io/badge/GitHub-any--person--front-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a> <img src="https://komarev.com/ghpvc/?username=any-person-front&style=for-the-badge&color=0055ff&label=PROFILE+VIEWS" />
+<a href="https://github.com/any-person-front"><img src="https://img.shields.io/badge/GitHub-any--person--front-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a> <img src="https://komarev.com/ghpvc/?username=abdugaffur-front&style=for-the-badge&color=0055ff&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -103,14 +101,11 @@ Let's Connect
 
 <div align="center">
 
-<a href="https://github.com/any-person-front">
+<a href="https://github.com/abdugaffue">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://t.me/">
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
 </a>
 <a href="mailto:your-email@example.com">
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
