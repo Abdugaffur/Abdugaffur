@@ -70,10 +70,7 @@ GitHub Statistics
 
 <div align="center">
 
-</a>
-<a href="https://github.com/any-person-front">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=any-person-front&layout=compact&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9" />
-</a>
+
 
 <br/><br/>
 
