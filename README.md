@@ -80,9 +80,6 @@ GitHub Statistics
 
 Contribution Activity
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=any-person-front&bg_color=0d1117&color=00d4ff&line=008cff&point=ffffff&area=true&hide_border=true" width="100%" />
 
 </div>
 
