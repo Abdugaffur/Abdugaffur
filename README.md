@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="https://github.com/any-person-front"><img src="https://img.shields.io/badge/GitHub-any--person--front-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a> <img src="https://komarev.com/ghpvc/?username=Abdugaffur&style=for-the-badge&color=0055ff&label=PROFILE+VIEWS" />
+<a href="https://github.com/Abdugaffur"><img src="https://img.shields.io/badge/GitHub-Abdugaffur-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a> <img src="https://komarev.com/ghpvc/?username=Abdugaffur&style=for-the-badge&color=0055ff&label=PROFILE+VIEWS" />
 
 </div>
 
